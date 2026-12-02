@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026: what we stopped and what we kept | beò Lab Notes</title>
+    <meta name="description" content="Five product lines, one app still in beta, a published framework, and the question beò is taking into 2027.">
+    <link rel="canonical" href="https://www.beo.llc/blog/2026-what-we-stopped-and-what-we-kept.html">
+    <link rel="icon" type="image/png" href="../assets/favicon.png">
+    <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300..700;1,9..40,300..700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --green-deep: #1B4332;
+            --green-primary: #2D5A27;
+            --sage: #5E6F5E;
+            --sage-light: #C2CEC2;
+            --cream: #FAFAF7;
+            --cream-warm: #F5F3EE;
+            --stone: #E8E6E1;
+            --text-primary: #1C1C1C;
+            --text-secondary: #4A4A4A;
+            --text-light: #5F5F5F;
+            --white: #FFFFFF;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; font-size: 16px; }
+        body { font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif; color: var(--text-primary); background: var(--cream); line-height: 1.7; -webkit-font-smoothing: antialiased; }
+        h1, h2, h3 { font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; line-height: 1.25; }
+        a { color: var(--green-primary); text-decoration: none; border-bottom: 1px solid var(--sage-light); transition: border-color 0.2s ease; }
+        a:hover { border-bottom-color: var(--green-primary); }
+
+        header { background: rgba(250, 250, 247, 0.92); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid rgba(0,0,0,0.04); position: fixed; top: 0; left: 0; right: 0; z-index: 100; }
+        .header-inner { max-width: 1120px; margin: 0 auto; padding: 0 clamp(1.25rem, 4vw, 3rem); display: flex; align-items: center; justify-content: space-between; height: 72px; }
+        .logo { display: flex; align-items: center; gap: 10px; text-decoration: none; border: none; }
+        .logo-text { font-family: 'Instrument Serif', Georgia, serif; font-size: 1.6rem; color: var(--green-deep); letter-spacing: -0.02em; }
+        .back-link { font-size: 0.9rem; color: var(--text-secondary); border: none; }
+        .back-link:hover { color: var(--green-primary); }
+
+        .post-header { max-width: 720px; margin: 0 auto; padding: clamp(7rem, 12vw, 9rem) clamp(1.25rem, 4vw, 3rem) 0; }
+        .post-header .back { font-size: 0.85rem; color: var(--text-light); border: none; display: inline-block; margin-bottom: 2rem; }
+        .post-header .back:hover { color: var(--green-primary); }
+        .post-header h1 { font-size: clamp(1.8rem, 4vw, 2.6rem); color: var(--green-deep); margin-bottom: 1rem; }
+        .post-meta { font-size: 0.85rem; color: var(--text-light); margin-bottom: 0.75rem; }
+        .post-author { display: flex; align-items: center; gap: 12px; padding-bottom: 2rem; border-bottom: 1px solid var(--stone); border: none; }
+        .post-author img { width: 40px; height: 40px; border-radius: 50%; object-fit: cover; }
+        .author-info { font-size: 0.85rem; }
+        .author-name { color: var(--text-primary); font-weight: 500; }
+        .author-title { color: var(--text-light); }
+
+        article { max-width: 720px; margin: 0 auto; padding: 2.5rem clamp(1.25rem, 4vw, 3rem) 5rem; }
+        article p { font-size: 1.05rem; color: var(--text-secondary); margin-bottom: 1.25rem; line-height: 1.8; }
+        article h2 { font-size: 1.5rem; color: var(--green-deep); margin: 2.5rem 0 1rem; }
+        article strong { color: var(--text-primary); font-weight: 600; }
+        article em { font-style: italic; }
+
+        .callout { background: var(--cream-warm); border-left: 3px solid var(--sage); padding: 1.25rem 1.5rem; border-radius: 0 8px 8px 0; margin: 1.5rem 0; }
+        .callout p { font-size: 0.98rem; margin-bottom: 0.5rem; }
+        .callout p:last-child { margin-bottom: 0; }
+
+        .cta-card { background: var(--green-deep); color: var(--cream); padding: clamp(2rem, 4vw, 2.5rem); border-radius: 12px; text-align: center; margin: 3rem 0; }
+        .cta-card h3 { font-size: 1.4rem; color: var(--cream); margin-bottom: 0.5rem; }
+        .cta-card p { color: rgba(250,250,247,0.7); margin-bottom: 1.25rem; font-size: 0.95rem; }
+        .cta-card a { display: inline-block; background: var(--cream); color: var(--green-deep); padding: 10px 28px; border-radius: 6px; font-weight: 500; font-size: 0.9rem; border: none; transition: background 0.2s ease; }
+        .cta-card a:hover { background: var(--white); }
+
+        .ref { font-size: 0.85rem; color: var(--text-light); }
+        .ref a { color: var(--green-primary); }
+
+        footer { background: var(--green-deep); color: rgba(250, 250, 247, 0.6); padding: 2.5rem 0; }
+        .footer-inner { max-width: 1120px; margin: 0 auto; padding: 0 clamp(1.25rem, 4vw, 3rem); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; font-size: 0.8rem; }
+        .footer-inner a { color: rgba(250, 250, 247, 0.4); border: none; margin-left: 1.5rem; }
+        .footer-inner a:hover { color: var(--cream); }
+        @media (max-width: 600px) { .footer-inner { flex-direction: column; text-align: center; } .footer-inner a { margin-left: 0; } }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-inner">
+            <a href="../index.html" class="logo" aria-label="beò homepage">
+                <span class="logo-text">beò</span>
+            </a>
+            <a href="../blog.html" class="back-link">&larr; Lab Notes</a>
+        </div>
+    </header>
+
+    <div class="post-header">
+        <h1>2026: what we stopped and what we kept</h1>
+        <p class="post-meta">2 December 2026</p>
+    </div>
+
+    <article>
+        <p>Over the past year or so we worked on five product lines. We end 2026 with one app in beta and one question.</p>
+
+        <h2>Stopped</h2>
+
+        <p>RAW, the earlier app, assessed phone habits and then offered small interventions. We rebuilt it as Flourish because we wanted a more positive experience.</p>
+
+        <p>A.P.E. used oculomotor research to give people a way to track their own cognition over time. Taking it further would have meant clinical regulation, so we stopped.</p>
+
+        <p>Signal was an attempt to measure the cognitive health of technical organisations. SHELL was behaviour-change work on identity and habit. Neither became a product. What we learned from both went into CHART, a framework for evidencing human oversight of AI, written by Julie Hendry and published free at <a href="https://juliehendry.com" target="_blank" rel="noopener">juliehendry.com</a>.</p>
+
+        <h2>Kept</h2>
+
+        <p>Flourish is the fourth version of our digital wellbeing app. Three earlier versions were stopped when the evidence did not hold up. This one is in TestFlight beta, and the <a href="../flourish.html">study behind it</a> was pre-registered on the Open Science Framework in February.</p>
+
+        <h2>Meanwhile</h2>
+
+        <p>In July the EU moved the date its high-risk AI rules start to apply, from 2 August 2026 to 2 December 2027. Those rules include the requirement that people can oversee high-risk systems. Organisations got sixteen more months. The AI they are deploying did not pause for it.</p>
+
+        <h2>Next year</h2>
+
+        <p>As AI takes on more of the work, can the people accountable for it still oversee it? Not on paper. In practice, on a Tuesday afternoon, when the system is wrong and sounds right.</p>
+
+        <p>That is what we are working on now.</p>
+
+        <p class="ref">Source for the EU dates: <a href="https://artificialintelligenceact.eu/ai-act-explorer/digital-omnibus/" target="_blank" rel="noopener">Digital Omnibus on AI, in force 27 July 2026</a>.</p>
+
+    </article>
+
+    <footer>
+        <div class="footer-inner">
+            <span>&copy; 2026 beò LLC</span>
+            <div>
+                <a href="../privacy.html">Privacy</a>
+                <a href="../terms.html">Terms</a>
+                <a href="../blog.html">Lab Notes</a>
+            </div>
+        </div>
+    </footer>
+<script src="../assets/cookies.js"></script>
+</body>
+</html>

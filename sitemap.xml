@@ -12,13 +12,18 @@
     </url>
     <url>
         <loc>https://www.beo.llc/blog.html</loc>
-        <lastmod>2026-07-04</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <priority>0.7</priority>
     </url>
     <url>
         <loc>https://www.beo.llc/pis.html</loc>
         <lastmod>2026-07-04</lastmod>
         <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://www.beo.llc/blog/2026-what-we-stopped-and-what-we-kept.html</loc>
+        <lastmod>2026-12-02</lastmod>
+        <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.beo.llc/blog/billions-spent-on-ai.html</loc>
