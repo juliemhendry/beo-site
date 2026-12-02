@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="beò is an AI governance and measurement practice. We help organisations evidence that humans oversee their AI systems in fact. Our research arm, beòLAB, runs pre-registered studies on technology and cognition.">
+    <title>beò | AI governance and measurement</title>
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+    <link rel="canonical" href="https://www.beo.llc/">
+    <meta property="og:title" content="beò | AI governance and measurement">
+    <meta property="og:description" content="We help organisations evidence that humans oversee their AI systems in fact.">
+    <meta property="og:image" content="https://www.beo.llc/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:url" content="https://www.beo.llc">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300..700;1,9..40,300..700&family=DM+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --green-deep: #1B4332;
+            --green-primary: #2D5A27;
+            --label: #5E6F5E;
+            --cream: #FAFAF7;
+            --stone: #DDE2DB;
+            --text-primary: #1C1C1C;
+            --text-secondary: #45483F;
+            --text-light: #5F5F5F;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { font-size: 16px; -webkit-text-size-adjust: 100%; }
+        body {
+            font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+            color: var(--text-primary);
+            background: var(--cream);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        h1, h2 { font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; line-height: 1.15; }
+        a { color: var(--green-primary); text-decoration: none; border-bottom: 1px solid rgba(45, 90, 39, 0.25); transition: border-color 0.2s ease, color 0.2s ease; }
+        a:hover { border-bottom-color: var(--green-primary); }
+        a:focus-visible { outline: 2px solid var(--green-primary); outline-offset: 3px; border-bottom-color: transparent; }
+
+        .container { max-width: 760px; margin: 0 auto; padding: 0 clamp(1.5rem, 5vw, 3rem); }
+        .label {
+            display: block;
+            font-family: 'DM Mono', ui-monospace, monospace;
+            font-size: 0.78rem;
+            font-weight: 500;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: var(--label);
+            margin-bottom: 1.5rem;
+        }
+
+        header { border-bottom: 1px solid var(--stone); }
+        .header-inner { display: flex; align-items: center; justify-content: space-between; height: 68px; }
+        .wordmark { font-family: 'Instrument Serif', Georgia, serif; font-size: 1.7rem; color: var(--green-deep); letter-spacing: -0.02em; border: none; }
+        .header-inner nav a { font-size: 0.9rem; color: var(--green-deep); font-weight: 500; border: none; }
+        .header-inner nav a:hover { color: var(--green-primary); }
+
+        section { padding: clamp(2.5rem, 6vw, 4rem) 0; border-top: 1px solid var(--stone); }
+        .hero { border-top: none; padding-top: clamp(3.5rem, 9vw, 6rem); }
+        .hero h1 { font-size: clamp(2.1rem, 5.5vw, 3.4rem); color: var(--green-deep); max-width: 16ch; margin-bottom: 1.5rem; }
+        .hero .lede { font-size: clamp(1.1rem, 2.2vw, 1.25rem); color: var(--text-secondary); max-width: 46ch; }
+        h2 { font-size: clamp(1.5rem, 3.5vw, 2rem); color: var(--green-deep); margin-bottom: 1.25rem; max-width: 24ch; }
+        section p { color: var(--text-secondary); max-width: 58ch; }
+        section p + p { margin-top: 1rem; }
+
+        .work dt { font-weight: 600; color: var(--text-primary); margin-top: 1.5rem; }
+        .work dt:first-child { margin-top: 0; }
+        .work dd { color: var(--text-secondary); max-width: 58ch; }
+
+        .pubs { list-style: none; margin-top: 1.75rem; }
+        .pubs li { display: grid; grid-template-columns: 4rem 1fr; gap: 1rem; padding: 0.9rem 0; border-top: 1px solid var(--stone); }
+        .pubs li:last-child { border-bottom: 1px solid var(--stone); }
+        .pubs .yr { font-family: 'DM Mono', ui-monospace, monospace; font-size: 0.85rem; color: var(--label); padding-top: 0.2rem; }
+        .pubs .venue { display: block; font-size: 0.85rem; color: var(--text-light); }
+
+        .contact-email { font-family: 'Instrument Serif', Georgia, serif; font-size: clamp(1.5rem, 3.5vw, 2rem); color: var(--green-deep); border-bottom: 1px solid var(--green-deep); display: inline-block; margin-bottom: 1rem; }
+
+        footer { border-top: 1px solid var(--stone); padding: 2rem 0 2.5rem; }
+        .footer-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+        .footer-links { display: flex; flex-wrap: wrap; gap: 0.4rem 1.5rem; font-size: 0.85rem; }
+        .footer-links a { color: var(--text-light); border-bottom-color: transparent; }
+        .footer-links a:hover { color: var(--green-primary); }
+        .footer-copy { font-size: 0.8rem; color: var(--text-light); }
+
+        .skip-link { position: absolute; top: -100px; left: 50%; transform: translateX(-50%); background: var(--green-deep); color: var(--cream); padding: 12px 24px; border-radius: 0 0 8px 8px; z-index: 200; border: none; }
+        .skip-link:focus { top: 0; }
+
+        @media (max-width: 760px) {
+            .footer-inner { flex-direction: column; align-items: flex-start; }
+        }
+    </style>
+</head>
+<body>
+
+<a href="#main" class="skip-link">Skip to main content</a>
+
+<header>
+    <div class="container header-inner">
+        <a href="/" class="wordmark" aria-label="beò home">be&ograve;</a>
+        <nav aria-label="Primary">
+            <a href="#contact">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<main id="main">
+    <div class="container">
+
+        <section class="hero">
+            <span class="label">AI Governance and Measurement</span>
+            <h1>Oversight you can evidence, not just assert.</h1>
+            <p class="lede">beò helps organisations show that humans oversee their AI systems in fact, with the measurement rigour of a research practice.</p>
+        </section>
+
+        <section id="services">
+            <span class="label">What we do</span>
+            <dl class="work">
+                <dt>Oversight assessment</dt>
+                <dd>Can the people accountable for an AI system detect when it is wrong, interpret what it is doing, and intervene in time? We test it and document the evidence.</dd>
+                <dt>Cognitive-impact measurement</dt>
+                <dd>How AI adoption changes the way a workforce thinks, decides and collaborates, measured over time with validated instruments.</dd>
+                <dt>Governance-claim evaluation</dt>
+                <dd>Do the instruments behind a safety, fairness or human-control claim measure what they say they measure?</dd>
+            </dl>
+        </section>
+
+        <section id="research">
+            <span class="label">beòLAB &middot; Research</span>
+            <h2>We publish what we find, including the null results.</h2>
+            <p>Every beòLAB study is pre-registered on the Open Science Framework before data collection. Our 2020 study found that a widely used smartphone-usage scale failed to predict people&rsquo;s actual device behaviour (r = .198, ns).</p>
+            <ul class="pubs">
+                <li>
+                    <span class="yr">2020</span>
+                    <span><a href="https://doi.org/10.31234/osf.io/z7yp5" target="_blank" rel="noopener">How does social media use affect attentional bias?</a><span class="venue">Pre-registered study &middot; PsyArXiv preprint</span></span>
+                </li>
+                <li>
+                    <span class="yr">2026</span>
+                    <span><a href="https://doi.org/10.17605/OSF.IO/4RS7C" target="_blank" rel="noopener">beòLAB Flourish: digital reconnection and perceived control</a><span class="venue">Pre-registered on OSF &middot; <a href="flourish.html">study details</a></span></span>
+                </li>
+            </ul>
+        </section>
+
+        <section id="contact">
+            <span class="label">Contact</span>
+            <a href="mailto:info@beo.llc" class="contact-email">info@beo.llc</a>
+            <p>Study participants: <a href="mailto:lab@beo.llc">lab@beo.llc</a>. Also on <a href="https://linkedin.com/company/beo-llc" target="_blank" rel="noopener">LinkedIn</a>.</p>
+        </section>
+
+    </div>
+</main>
+
+<footer>
+    <div class="container footer-inner">
+        <nav class="footer-links" aria-label="Footer">
+            <a href="blog.html">Lab Notes</a>
+            <a href="flourish.html">Study participants</a>
+            <a href="privacy.html">Privacy</a>
+            <a href="terms.html">Terms</a>
+        </nav>
+        <span class="footer-copy">&copy; 2026 be&ograve; LLC</span>
+    </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "beò LLC",
+  "url": "https://www.beo.llc",
+  "email": "info@beo.llc",
+  "description": "AI governance and measurement practice. beò helps organisations evidence that humans oversee their AI systems in fact. Its research arm, beòLAB, runs pre-registered studies on technology and cognition.",
+  "sameAs": ["https://linkedin.com/company/beo-llc"]
+}
+</script>
+<script>
+    document.querySelectorAll('a[href^="mailto:"]').forEach(function(el) {
+        el.addEventListener('click', function() {
+            if (typeof window.gtag === 'function') gtag('event', 'email_click', { location: 'homepage' });
+        });
+    });
+</script>
+<script src="assets/cookies.js"></script>
+</body>
+</html>

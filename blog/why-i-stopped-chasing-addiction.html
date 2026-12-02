@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Why I Stopped Chasing 'Addiction' | beò Lab Notes</title>
+    <meta name="description" content="In 2020, my research tested whether intense social media use affects attention. The Stroop task found nothing. But a measurement validity finding changed everything.">
+    <link rel="icon" type="image/png" href="../assets/favicon.png">
+    <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300..700;1,9..40,300..700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --green-deep: #1B4332;
+            --green-primary: #2D5A27;
+            --sage: #5E6F5E;
+            --sage-light: #C2CEC2;
+            --cream: #FAFAF7;
+            --cream-warm: #F5F3EE;
+            --stone: #E8E6E1;
+            --text-primary: #1C1C1C;
+            --text-secondary: #4A4A4A;
+            --text-light: #5F5F5F;
+            --white: #FFFFFF;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; font-size: 16px; }
+        body { font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif; color: var(--text-primary); background: var(--cream); line-height: 1.7; -webkit-font-smoothing: antialiased; }
+        h1, h2, h3 { font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; line-height: 1.25; }
+        a { color: var(--green-primary); text-decoration: none; border-bottom: 1px solid var(--sage-light); transition: border-color 0.2s ease; }
+        a:hover { border-bottom-color: var(--green-primary); }
+
+        header { background: rgba(250, 250, 247, 0.92); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid rgba(0,0,0,0.04); position: fixed; top: 0; left: 0; right: 0; z-index: 100; }
+        .header-inner { max-width: 1120px; margin: 0 auto; padding: 0 clamp(1.25rem, 4vw, 3rem); display: flex; align-items: center; justify-content: space-between; height: 72px; }
+        .logo { display: flex; align-items: center; gap: 10px; text-decoration: none; border: none; }
+        .logo img { width: 36px; height: 36px; border-radius: 8px; }
+        .logo-text { font-family: 'Instrument Serif', Georgia, serif; font-size: 1.6rem; color: var(--green-deep); letter-spacing: -0.02em; }
+        .back-link { font-size: 0.9rem; color: var(--text-secondary); border: none; }
+        .back-link:hover { color: var(--green-primary); }
+
+        .post-header { max-width: 720px; margin: 0 auto; padding: clamp(7rem, 12vw, 9rem) clamp(1.25rem, 4vw, 3rem) 0; }
+        .post-header .back { font-size: 0.85rem; color: var(--text-light); border: none; display: inline-block; margin-bottom: 2rem; }
+        .post-header .back:hover { color: var(--green-primary); }
+        .post-header h1 { font-size: clamp(1.8rem, 4vw, 2.6rem); color: var(--green-deep); margin-bottom: 1rem; }
+        .post-meta { font-size: 0.85rem; color: var(--text-light); margin-bottom: 0.75rem; }
+        .post-author { display: flex; align-items: center; gap: 12px; padding-bottom: 2rem; border-bottom: 1px solid var(--stone); border: none; }
+        .post-author img { width: 40px; height: 40px; border-radius: 50%; object-fit: cover; }
+        .author-info { font-size: 0.85rem; }
+        .author-name { color: var(--text-primary); font-weight: 500; }
+        .author-title { color: var(--text-light); }
+
+        article { max-width: 720px; margin: 0 auto; padding: 2.5rem clamp(1.25rem, 4vw, 3rem) 5rem; }
+        article p { font-size: 1.05rem; color: var(--text-secondary); margin-bottom: 1.25rem; line-height: 1.8; }
+        article h2 { font-size: 1.5rem; color: var(--green-deep); margin: 2.5rem 0 1rem; }
+        article strong { color: var(--text-primary); font-weight: 600; }
+        article em { font-style: italic; }
+
+        .callout { background: var(--cream-warm); border-left: 3px solid var(--sage); padding: 1.25rem 1.5rem; border-radius: 0 8px 8px 0; margin: 1.5rem 0; }
+        .callout p { font-size: 0.98rem; margin-bottom: 0.5rem; }
+        .callout p:last-child { margin-bottom: 0; }
+
+        .cta-card { background: var(--green-deep); color: var(--cream); padding: clamp(2rem, 4vw, 2.5rem); border-radius: 12px; text-align: center; margin: 3rem 0; }
+        .cta-card h3 { font-size: 1.4rem; color: var(--cream); margin-bottom: 0.5rem; }
+        .cta-card p { color: rgba(250,250,247,0.7); margin-bottom: 1.25rem; font-size: 0.95rem; }
+        .cta-card a { display: inline-block; background: var(--cream); color: var(--green-deep); padding: 10px 28px; border-radius: 6px; font-weight: 500; font-size: 0.9rem; border: none; transition: background 0.2s ease; }
+        .cta-card a:hover { background: var(--white); }
+
+        .ref { font-size: 0.85rem; color: var(--text-light); }
+        .ref a { color: var(--green-primary); }
+
+        footer { background: var(--green-deep); color: rgba(250, 250, 247, 0.6); padding: 2.5rem 0; }
+        .footer-inner { max-width: 1120px; margin: 0 auto; padding: 0 clamp(1.25rem, 4vw, 3rem); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; font-size: 0.8rem; }
+        .footer-inner a { color: rgba(250, 250, 247, 0.4); border: none; margin-left: 1.5rem; }
+        .footer-inner a:hover { color: var(--cream); }
+        @media (max-width: 600px) { .footer-inner { flex-direction: column; text-align: center; } .footer-inner a { margin-left: 0; } }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-inner">
+            <a href="../index.html" class="logo" aria-label="beò homepage">
+                <span class="logo-text">beò</span>
+            </a>
+            <a href="../blog.html" class="back-link">&larr; Lab Notes</a>
+        </div>
+    </header>
+
+    <div class="post-header">
+        <h1>Why I Stopped Chasing 'Addiction'</h1>
+        <p class="post-meta">5 February 2026</p>
+    </div>
+
+    <article>
+        <p>In 2020, I ran my MSc research expecting to find that heavy social media users would show attentional bias for social media-related words. I used a Stroop task, the MTUAS and SUQ questionnaires, and collected actual iPhone Screen Time data from 82 participants. I was ready to prove the effect was real.</p>
+
+        <h2>What I found</h2>
+
+        <p>The Stroop task showed no attentional bias. F(2,76) = 0.82, p = 0.44. Adding smartphone use as a covariate made no difference. Substituting actual iPhone Screen Time data for self-reported use still showed nothing. The standard prediction in the field, that intense social media users would show selective attention effects, was not supported.</p>
+
+        <p>I was confused. The headline finding was a null result.</p>
+
+        <div class="callout">
+            <p><strong>But something else emerged from the data.</strong> The MTUAS Social Media subscale correlated significantly with actual iPhone Screen Time (r = .322, p &lt; .01), pickups (r = .233, p &lt; .05), and notifications (r = .243, p &lt; .05). People could report their social media use fairly accurately. However, the MTUAS Smartphone subscale showed no significant correlation with actual iPhone data (r = .198, ns). One of the most cited instruments in the field failed to predict actual device behaviour.</p>
+        </div>
+
+        <h2>What I learned since</h2>
+
+        <p>The measurement validity finding turned out to be more important than the null Stroop result. Researchers like Andrews et al. (2015) and Ellis et al. (2019) had already shown that self-reported device use often doesn't match reality. My data added to this: even within the same study, one subscale worked and another didn't.</p>
+
+        <p>If the instruments we use to measure technology use can't reliably predict actual behaviour, then any research built on those instruments, including studies of attention, wellbeing, and cognitive impact, is compromised from the start.</p>
+
+        <p>In 2023, researchers validated something different: the Digital Flourishing Scale. Instead of measuring pathology, it measures whether technology supports meaningful relationships, authentic self-expression, and sense of purpose. The Self-Control subscale specifically asks whether you feel in control of your digital life.</p>
+
+        <p>The question shifted from "what's wrong with you?" to "is technology helping you live well?"</p>
+
+        <h2>Why this changes beò</h2>
+
+        <p>My 2020 self would have built another shame-based app showing scary screen time numbers.</p>
+
+        <p>Instead, beò starts from measurement validity. We use instruments that have been validated against actual behaviour. We ask: do you feel like technology is serving your life? Can simple microhabits (breathing, movement, nature, connection) shift that feeling?</p>
+
+        <p>I'm not measuring screen time reduction (research shows "digital detox" apps struggle with this anyway). I'm measuring whether you feel more in control. Whether technology feels like it's working for you.</p>
+
+        <h2>The honest bit</h2>
+
+        <p>I'm using the latest validated measures (2023, peer-reviewed, published in Journal of Happiness Studies). My 2020 research taught me that the choice of instrument is a consequential methodological decision. When better tools exist, use them.</p>
+
+        <p>We're pre-registering our hypotheses, acknowledging our limitations (self-selected sample, no control group, 4-week duration), and sharing what we find, including what doesn't work.</p>
+
+        <p>That's the kind of research I want to do.</p>
+
+        <p class="ref"><em>Read the full 2020 study: <a href="https://osf.io/preprints/psyarxiv/z7yp5" target="_blank" rel="noopener">How does social media use affect attentional bias?</a> (PsyArXiv preprint)</em></p>
+
+        <div class="cta-card">
+            <h3>Help us find out</h3>
+            <p>Join our study and help test whether evidence-based microhabits can help people feel more in control of their relationship with technology.</p>
+            <a href="../flourish.html">Join the research</a>
+        </div>
+    </article>
+
+    <footer>
+        <div class="footer-inner">
+            <span>&copy; 2026 beò LLC</span>
+            <div>
+                <a href="../privacy.html">Privacy</a>
+                <a href="../terms.html">Terms</a>
+                <a href="../blog.html">Lab Notes</a>
+            </div>
+        </div>
+    </footer>
+<script src="../assets/cookies.js"></script>
+</body>
+</html>
